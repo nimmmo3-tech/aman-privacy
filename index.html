@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سياسة الخصوصية — أمان (Aman)</title>
+  <style>
+    :root {
+      --primary: #1F4FD8;
+      --primary-dark: #163AA6;
+      --primary-soft: #EEF2FF;
+      --bg: #F3F5FA;
+      --surface: #FFFFFF;
+      --text: #1A202C;
+      --text-muted: #4A5568;
+      --border: #E2E8F0;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #FFFFFF;
+      padding: 28px 16px 40px;
+      box-shadow: 0 4px 20px rgba(31, 79, 216, 0.22);
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.9);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--primary);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .hero h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .hero-meta {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    main {
+      max-width: 860px;
+      margin: -20px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 24px 22px;
+      margin-bottom: 16px;
+    }
+
+    .card h2 {
+      color: var(--primary);
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card p {
+      color: var(--text);
+      margin-bottom: 10px;
+      font-size: 0.98rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      padding-inline-start: 22px;
+      margin-top: 8px;
+    }
+
+    .card li {
+      margin-bottom: 9px;
+      color: var(--text);
+      font-size: 0.97rem;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-box {
+      background: var(--primary-soft);
+      border-inline-start: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      background: #F1F5F9;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      padding: 12px 16px 32px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (min-width: 640px) {
+      .hero {
+        padding: 36px 24px 48px;
+      }
+
+      .hero h1 {
+        font-size: 2.05rem;
+      }
+
+      main {
+        padding: 0 24px;
+      }
+
+      .card {
+        padding: 28px 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="topbar">
+        <div class="brand">
+          <span class="brand-badge" aria-hidden="true">أ</span>
+          <span id="brand-name-ar">أمان — Aman</span>
+          <span id="brand-name-en" class="hidden">Aman — أمان</span>
+        </div>
+
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="btn-ar" class="lang-btn active" aria-pressed="true" onclick="setLanguage('ar')">العربية</button>
+          <button type="button" id="btn-en" class="lang-btn" aria-pressed="false" onclick="setLanguage('en')">English</button>
+        </div>
+      </div>
+
+      <div id="hero-ar">
+        <h1>سياسة الخصوصية لتطبيق أمان</h1>
+        <p class="hero-meta">آخر تحديث: 31 ديسمبر 2026</p>
+      </div>
+
+      <div id="hero-en" class="hidden">
+        <h1>Privacy Policy for Aman</h1>
+        <p class="hero-meta">Last updated: December 31, 2026</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Arabic Content -->
+    <div id="content-ar">
+      <section class="card">
+        <h2>1. نظرة عامة</h2>
+        <p>
+          <strong>أمان (Aman)</strong> هو تطبيق لسلامة العائلة مصمّم لربط أفراد الأسرة داخل دوائر عائلية خاصة. يوفّر التطبيق خريطة مباشرة لمواقع أفراد الدائرة، والمناطق الآمنة، وتنبيهات الصمت وانخفاض البطارية الصادقة، ورسائل الاطمئنان العائلية، وتنبيهات الطوارئ (SOS).
+        </p>
+        <p>
+          توضح هذه السياسة البيانات التي يجمعها التطبيق، وكيفية استخدامها وحمايتها، وخيارات الحذف المتاحة لك.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. البيانات التي نجمعها والغرض منها</h2>
+        <ul>
+          <li>
+            <strong>البريد الإلكتروني للمصادقة:</strong> يُستخدم لتسجيل الدخول وإدارة الحساب عبر Supabase Auth. لا يستخدم التطبيق التحقق عبر رسائل SMS ولا يطلب أذونات قراءة حالة الهاتف (<code>READ_PHONE_STATE</code>) أو رقم شريحة SIM.
+          </li>
+          <li>
+            <strong>بيانات الملف الشخصي الاختيارية:</strong> الاسم الأول، واسم العائلة، ورقم الهاتف الدولي (اختياري بالكامل)، وتُستخدم فقط لتعريف أفراد الدائرة وتمكين الاتصال الهاتفي المباشر بنقرة واحدة داخل الدائرة العائلية.
+          </li>
+          <li>
+            <strong>بيانات الموقع الجغرافي (GPS) في الوقت الفعلي وفي الخلفية:</strong> بما في ذلك إذن الموقع في الخلفية (<code>ACCESS_BACKGROUND_LOCATION</code>)، والسرعة، ودقة الموقع، والطوابع الزمنية؛ وذلك لعرض الخريطة المباشرة، وإرسال تنبيهات الدخول والخروج من المناطق الآمنة، والاحتفاظ بسجل المواقع، وتوفير مسار البحث أثناء حالات الطوارئ (SOS).
+          </li>
+          <li>
+            <strong>مستوى البطارية ونبض الاتصال (Heartbeat):</strong> لعرض حالة الجهاز بصدق أمام أفراد الدائرة وتنبيه العائلة عند انخفاض البطارية أو انقطاع الاتصال لفترة مطوّلة.
+          </li>
+          <li>
+            <strong>رسائل الاطمئنان العائلية ورموز الإشعارات:</strong> رسائل المحادثة/الاطمئنان داخل الدائرة، ورموز Firebase Cloud Messaging (FCM) لإيصال التنبيهات الفورية.
+          </li>
+          <li>
+            <strong>طابور التخزين المحلي المؤقت دون اتصال (Offline Queue):</strong> عند انقطاع الإنترنت، يحفظ التطبيق مؤقتًا على الجهاز طلبات الطوارئ (SOS) المعلّقة، ونقاط مسار الطوارئ، وأحدث نقاط الموقع، ويقوم بإرسالها تلقائيًا فور عودة الاتصال بالإنترنت.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. خصوصية الرؤية والأطراف الثالثة</h2>
+        <ul>
+          <li>
+            <strong>الدائرة العائلية الخاصة فقط:</strong> لا تظهر بياناتك وموقعك إلا لأعضاء دائرتك العائلية الخاصة، ويتم فرض ذلك على مستوى الخادم عبر قواعد أمان الصفوف (Row-Level Security - RLS).
+          </li>
+          <li>
+            <strong>عدم البيع أو المتاجرة:</strong> لا نبيع بياناتك الشخصية أو نؤجّرها أو نتاجر بها مع أي معلنين أو جهات تسويقية أو أطراف ثالثة.
+          </li>
+          <li>
+            <strong>مزوّدو البنية التحتية الأساسيون فقط:</strong> يعتمد التطبيق على الخدمات التالية لتشغيل وظائفه الأساسية:
+            <strong>Supabase</strong> (المصادقة، وقاعدة البيانات، والدوال السحابية Edge Functions)، و<strong>Firebase Cloud Messaging</strong> (إيصال الإشعارات الفورية)، و<strong>OpenFreeMap / OpenStreetMap</strong> (عرض بلاطات الخريطة).
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. الاحتفاظ بالبيانات والحذف التلقائي</h2>
+        <p>يطبق التطبيق سياسات حذف تلقائي صارمة لتقليل البيانات المخزنة:</p>
+        <ul>
+          <li><strong>سجل المواقع:</strong> يُحذف تلقائيًا بعد مرور 7 أيام.</li>
+          <li><strong>رسائل الاطمئنان العائلية:</strong> تُحذف تلقائيًا بعد مرور 7 أيام.</li>
+          <li><strong>حوادث الطوارئ (SOS) المغلقة:</strong> تنتهي صلاحيتها وتُزال تلقائيًا بعد 7 أيام من إغلاقها.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. خصوصية الأطفال</h2>
+        <p>
+          تطبيق أمان مخصّص للاستخدام العائلي تحت إشراف الوالدين أو أولياء الأمور، ولا يعرض أي إعلانات مخصّصة للأطفال.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. حذف الحساب والبيانات</h2>
+        <p>
+          يمكنك حذف حسابك وبياناتك المرتبطة به في أي وقت مباشرة من داخل التطبيق (عبر الدالة السحابية <code>delete-account</code>).
+        </p>
+        <div class="highlight-box">
+          كما يمكنك طلب حذف الحساب أو الاستفسار عن الخصوصية عبر البريد الإلكتروني:
+          <a href="mailto:engsherbiny@hotmail.com">engsherbiny@hotmail.com</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>7. التحديثات على هذه السياسة</h2>
+        <p>
+          قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتعكس التحسينات في التطبيق أو المتطلبات القانونية. سيتم نشر أي تحديث في هذه الصفحة مع تحديث تاريخ «آخر تحديث» في الأعلى.
+        </p>
+      </section>
+    </div>
+
+    <!-- English Content -->
+    <div id="content-en" class="hidden">
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          <strong>Aman (أمان)</strong> is a family safety application designed for private family circles. It provides a live family map, safe zones, honest heartbeat/silence and low-battery alerts, family check-in messages, and SOS emergency alerts.
+        </p>
+        <p>
+          This Privacy Policy explains what data Aman collects, how it is used and protected, and how you can delete your account and data.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Collected &amp; Purpose</h2>
+        <ul>
+          <li>
+            <strong>Email address for authentication:</strong> Used for sign-in and account management via Supabase Auth. Aman does not use SMS OTP and does not request <code>READ_PHONE_STATE</code> or SIM phone-number permissions.
+          </li>
+          <li>
+            <strong>Optional profile details:</strong> Optional first name, last name, and optional international phone number used solely to identify family members and enable one-tap calling inside the family circle.
+          </li>
+          <li>
+            <strong>Real-time and background GPS location:</strong> Including background location permission (<code>ACCESS_BACKGROUND_LOCATION</code>), speed, accuracy, and timestamps, used for the live map, safe-zone enter/exit alerts, location history, and SOS search trails.
+          </li>
+          <li>
+            <strong>Battery level &amp; connectivity heartbeat:</strong> Used to display honest device status to family members and alert the circle on low battery or prolonged silence.
+          </li>
+          <li>
+            <strong>Family check-in messages &amp; push tokens:</strong> Check-in messages shared inside your circle and Firebase Cloud Messaging (FCM) tokens for push notification delivery.
+          </li>
+          <li>
+            <strong>Temporary local Offline Queue storage:</strong> When internet connectivity is unavailable, Aman temporarily stores pending SOS triggers, SOS trail points, and recent location fixes on the device, and automatically flushes them when connectivity returns.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Data Visibility &amp; Third Parties</h2>
+        <ul>
+          <li>
+            <strong>Private family circle only:</strong> Your data is visible only to members of your private family circle, enforced by server-side Row-Level Security (RLS).
+          </li>
+          <li>
+            <strong>Never sold or traded:</strong> Your data is never sold, rented, or traded to advertisers or third parties.
+          </li>
+          <li>
+            <strong>Essential infrastructure providers only:</strong> Aman relies only on <strong>Supabase</strong> (authentication, database, and edge functions), <strong>Firebase Cloud Messaging</strong> (push notification delivery), and <strong>OpenFreeMap / OpenStreetMap</strong> (map tiles).
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Data Retention &amp; Automatic Deletion</h2>
+        <p>Aman automatically purges short-lived operational data:</p>
+        <ul>
+          <li><strong>Location history:</strong> Automatically purged after 7 days.</li>
+          <li><strong>Family check-in messages:</strong> Automatically purged after 7 days.</li>
+          <li><strong>Closed SOS incidents:</strong> Expire and are removed 7 days after closing.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Aman is intended for family use under parent or guardian supervision and serves no personalized ads to children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Account &amp; Data Deletion</h2>
+        <p>
+          You can delete your account and associated data directly inside the app at any time (backed by the <code>delete-account</code> Edge Function).
+        </p>
+        <div class="highlight-box">
+          You may also request account deletion or ask privacy questions by emailing:
+          <a href="mailto:engsherbiny@hotmail.com">engsherbiny@hotmail.com</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>7. Policy Updates</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Any changes will be posted on this page with an updated "Last updated" date at the top.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span id="footer-ar">© 2026 تطبيق أمان (Aman) — جميع الحقوق محفوظة</span>
+    <span id="footer-en" class="hidden">© 2026 Aman (أمان) — All rights reserved</span>
+  </footer>
+
+  <script>
+    function setLanguage(lang) {
+      var isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.title = isAr
+        ? 'سياسة الخصوصية — أمان (Aman)'
+        : 'Privacy Policy — Aman (أمان)';
+
+      document.getElementById('brand-name-ar').classList.toggle('hidden', !isAr);
+      document.getElementById('brand-name-en').classList.toggle('hidden', isAr);
+      document.getElementById('hero-ar').classList.toggle('hidden', !isAr);
+      document.getElementById('hero-en').classList.toggle('hidden', isAr);
+      document.getElementById('content-ar').classList.toggle('hidden', !isAr);
+      document.getElementById('content-en').classList.toggle('hidden', isAr);
+      document.getElementById('footer-ar').classList.toggle('hidden', !isAr);
+      document.getElementById('footer-en').classList.toggle('hidden', isAr);
+
+      var btnAr = document.getElementById('btn-ar');
+      var btnEn = document.getElementById('btn-en');
+      btnAr.classList.toggle('active', isAr);
+      btnAr.setAttribute('aria-pressed', isAr ? 'true' : 'false');
+      btnEn.classList.toggle('active', !isAr);
+      btnEn.setAttribute('aria-pressed', !isAr ? 'true' : 'false');
+    }
+  </script>
+</body>
+</html>
